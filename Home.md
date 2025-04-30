@@ -1,8 +1,7 @@
-**## 
-***
-Welcome to the project Virtual_Environments wiki!**
 
-This repository contains the project carried out during the Master of Science in Business Engineering at SUPSI (University of Applied Sciences and Arts of Southern Switzerland) in Lugano, under the supervision of Prof. Diego Rovere. Using the DDD Model Editor simulator, we built a virtual-environment simulation of automated production systems.
+## Welcome to the project Virtual_Environments wiki!
+
+_This repository contains the project carried out during the Master of Science in Business Engineering at SUPSI (University of Applied Sciences and Arts of Southern Switzerland) in Lugano, under the supervision of Prof. Diego Rovere. Using the DDD Model Editor simulator, we built a virtual-environment simulation of automated production systems._
 
 
 ## Process Description
@@ -43,6 +42,8 @@ This repository contains the project carried out during the Master of Science in
 7. **Defective-Board Removal (Station K11 → D2)**  
    Robot **R4** picks defective boards from `K10` and transports them to disposal station `D2`.  
 ********
+
+## Process Map
 
 <img width="808" alt="image" src="https://github.com/user-attachments/assets/e1512fd4-967a-49cf-8e32-80f1786673be" />
 
